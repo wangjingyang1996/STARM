@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "starm"
+version = "0.1.0"
+description = "Production-only global runoff inference for STARM"
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "pandas",
+    "PyYAML",
+    "torch",
+    "zarr<3",
+    "tqdm",
+    "netCDF4",
+    "xarray",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

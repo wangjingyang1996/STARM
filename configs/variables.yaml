@@ -1,0 +1,61 @@
+variables:
+  dyn_vars:
+    - rf
+    - t2m
+    - ssr
+    - str
+    - ws
+    - d2m
+    - tet
+    - sml
+    - sf
+  
+  stat_vars:
+    - elevation
+    - slope
+    - aspect_x
+    - aspect_y
+    - slt
+  
+  half_stat_vars:
+    - lu
+
+  static_groups:
+    topographic:
+      - elevation
+      - slope
+      - aspect_x
+      - aspect_y
+    surface_type:
+      - slt
+      - lu
+    water_storage:
+      - swvl1
+      - swvl2
+      - swvl3
+      - swvl4
+    snow_storage:
+      - sd
+    leaf_area:
+      - lai_hv
+      - lai_lv
+
+  physical_groups:
+    rainfall:
+      main: [rf]
+      aux: [t2m, d2m]
+      stat_mod: [topographic]
+    snowmelt:
+      main: [sml]
+      aux: [t2m, ssr, str, ws, sf, rf]
+      stat_mod: [topographic, snow_storage]
+    evaporation:
+      main: [tet]
+      aux: [ssr, str, ws, t2m]
+      stat_mod: [topographic, surface_type, leaf_area, water_storage]
+
+  target_var: runoff
+
+cat_cardinalities:
+  lu: 10
+  slt: 10

@@ -1,0 +1,27 @@
+paths:
+  # Set these to the externally provisioned normalized Zarr stores.
+  era5_zarr: /path/to/era5_normalized.zarr
+  static_zarr: /path/to/static_normalized.zarr
+  variable_registry: dataset/metadata/variable_registry.json
+  norm_params: dataset/metadata/normalization_params.pkl
+  # Set this to the externally provisioned checkpoint directory.
+  checkpoints: /path/to/checkpoints
+  output_dir: runs/outputs
+  state_dir: runs/state
+date:
+  start: '2025-09-01'
+  end: '2026-08-31'
+model:
+  window_size: 7
+  seq_length: 12
+  hidden_dim: 256
+  num_heads: 8
+  num_layers: 3
+  dropout: 0.1
+  patch_stride: 1
+  quantiles:
+  - 0.1
+  - 0.5
+  - 0.9
+production:
+  batch_size: 16

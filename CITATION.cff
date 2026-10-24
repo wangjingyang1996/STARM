@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+title: "STARM Production Inference Code"
+message: "If you use the STARM production inference code, please cite the associated paper(s) and data release(s)."
+authors:
+  - name: "STARM contributors"
+license: "MIT"
+version: "0.1.0"

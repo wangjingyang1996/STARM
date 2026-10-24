@@ -1,0 +1,589 @@
+{
+  "version": "2.0",
+  "generated_at": "2026-06-21T04:18:56.649472+00:00",
+  "sampling": {
+    "spatial_points": 0,
+    "temporal_steps": 12,
+    "border_buffer": 3,
+    "seed": 42,
+    "total_land_grids": 0
+  },
+  "source_fingerprints": {
+    "dyn": "sha256:54f8f3984348ed47a23ca3135f16ba5f77896aac0d801c235f0dd1a0eb68f898",
+    "stat": "sha256:bb8a74045f66a1c97df3276fda9c020c691560a6681f9fc8a41f44f33f86fed8",
+    "obs": "sha256:6e0fce6483efb60c8071c857118bb5b7345905d568ab0877c845dc22785bd551"
+  },
+  "channels": {
+    "dynamic_input": {
+      "total": 9,
+      "variables": {
+        "rf": {
+          "index": 0,
+          "unit": "mm/day",
+          "zarr_store": "era5_normalized.zarr",
+          "stats": {
+            "min": -4.878027439117432,
+            "max": 110.82825469970703,
+            "mean": 1.8534173965454102,
+            "std": 3.0366435050964355,
+            "p99": 13.383790969848633,
+            "n_valid": 1000000,
+            "n_nan": 0
+          },
+          "shape": [
+            12,
+            160,
+            260
+          ]
+        },
+        "sf": {
+          "index": 1,
+          "unit": "mm/day",
+          "zarr_store": "era5_normalized.zarr",
+          "stats": {
+            "min": 0.0,
+            "max": 24.97214698791504,
+            "mean": 0.34016555547714233,
+            "std": 0.7855245471000671,
+            "p99": 3.19793438911438,
+            "n_valid": 1000000,
+            "n_nan": 0
+          },
+          "shape": [
+            12,
+            160,
+            260
+          ]
+        },
+        "t2m": {
+          "index": 2,
+          "unit": "K",
+          "zarr_store": "era5_normalized.zarr",
+          "stats": {
+            "min": 225.35621643066406,
+            "max": 314.2481689453125,
+            "mean": 281.7195739746094,
+            "std": 17.479928970336914,
+            "p99": 306.74920654296875,
+            "n_valid": 1000000,
+            "n_nan": 0
+          },
+          "shape": [
+            12,
+            160,
+            260
+          ]
+        },
+        "ssr": {
+          "index": 3,
+          "unit": "J/m2",
+          "zarr_store": "era5_normalized.zarr",
+          "stats": {
+            "min": 0.0,
+            "max": 349.0381164550781,
+            "mean": 131.9008026123047,
+            "std": 76.2235107421875,
+            "p99": 272.1354064941406,
+            "n_valid": 1000000,
+            "n_nan": 0
+          },
+          "shape": [
+            12,
+            160,
+            260
+          ]
+        },
+        "str": {
+          "index": 4,
+          "unit": "J/m2",
+          "zarr_store": "era5_normalized.zarr",
+          "stats": {
+            "min": -201.96878051757812,
+            "max": 18.649259567260742,
+            "mean": -64.01793670654297,
+            "std": 32.9627571105957,
+            "p99": -14.724791526794434,
+            "n_valid": 1000000,
+            "n_nan": 0
+          },
+          "shape": [
+            12,
+            160,
+            260
+          ]
+        },
+        "ws": {
+          "index": 5,
+          "unit": "m/s",
+          "zarr_store": "era5_normalized.zarr",
+          "stats": {
+            "min": 0.0013999668881297112,
+            "max": 13.21073055267334,
+            "mean": 1.5208957195281982,
+            "std": 1.281782865524292,
+            "p99": 6.3111701011657715,
+            "n_valid": 1000000,
+            "n_nan": 0
+          },
+          "shape": [
+            12,
+            160,
+            260
+          ]
+        },
+        "d2m": {
+          "index": 6,
+          "unit": "K",
+          "zarr_store": "era5_normalized.zarr",
+          "stats": {
+            "min": 220.8612060546875,
+            "max": 300.01031494140625,
+            "mean": 274.149169921875,
+            "std": 15.51772689819336,
+            "p99": 296.8104248046875,
+            "n_valid": 1000000,
+            "n_nan": 0
+          },
+          "shape": [
+            12,
+            160,
+            260
+          ]
+        },
+        "tet": {
+          "index": 7,
+          "unit": "m",
+          "zarr_store": "era5_normalized.zarr",
+          "stats": {
+            "min": -77.31385040283203,
+            "max": 0.5090013146400452,
+            "mean": -6.58257532119751,
+            "std": 6.552819728851318,
+            "p99": 0.057641416788101196,
+            "n_valid": 1000000,
+            "n_nan": 0
+          },
+          "variable_alias": "pet",
+          "shape": [
+            12,
+            160,
+            260
+          ]
+        },
+        "sml": {
+          "index": 8,
+          "unit": "m",
+          "zarr_store": "era5_normalized.zarr",
+          "stats": {
+            "min": 0.0,
+            "max": 32.52861404418945,
+            "mean": 0.2722978889942169,
+            "std": 1.1899869441986084,
+            "p99": 5.867181301116943,
+            "n_valid": 1000000,
+            "n_nan": 0
+          },
+          "shape": [
+            12,
+            160,
+            260
+          ]
+        }
+      }
+    },
+    "static": {
+      "total": 13,
+      "variables": {
+        "elevation": {
+          "index": 0,
+          "unit": "m",
+          "zarr_store": "static_normalized.zarr",
+          "stats": {
+            "min": -78.00847625732422,
+            "max": 5479.85693359375,
+            "mean": 681.8477783203125,
+            "std": 875.4276733398438,
+            "p99": 4706.5029296875,
+            "n_valid": 5000,
+            "n_nan": 0
+          }
+        },
+        "aspect_x": {
+          "index": 1,
+          "unit": "dimensionless",
+          "zarr_store": "static_normalized.zarr",
+          "stats": {
+            "min": -1.0,
+            "max": 1.0,
+            "mean": 0.0022463432978838682,
+            "std": 0.718368411064148,
+            "p99": 0.9994933009147644,
+            "n_valid": 5000,
+            "n_nan": 0
+          }
+        },
+        "aspect_y": {
+          "index": 2,
+          "unit": "dimensionless",
+          "zarr_store": "static_normalized.zarr",
+          "stats": {
+            "min": -1.0,
+            "max": 1.0,
+            "mean": -0.01484887208789587,
+            "std": 0.6955007910728455,
+            "p99": 0.9992053508758545,
+            "n_valid": 5000,
+            "n_nan": 0
+          }
+        },
+        "slope": {
+          "index": 3,
+          "unit": "degrees",
+          "zarr_store": "static_normalized.zarr",
+          "stats": {
+            "min": 2.8956299502169713e-05,
+            "max": 0.13113448023796082,
+            "mean": 0.0074890656396746635,
+            "std": 0.011515727266669273,
+            "p99": 0.059037741273641586,
+            "n_valid": 5000,
+            "n_nan": 0
+          }
+        },
+        "slt": {
+          "index": 4,
+          "unit": "class_id",
+          "zarr_store": "static_normalized.zarr",
+          "stats": {
+            "min": 0.0,
+            "max": 7.0,
+            "mean": 2.4102156162261963,
+            "std": 1.289921522140503,
+            "p99": 5.9999847412109375,
+            "n_valid": 5000,
+            "n_nan": 0
+          }
+        },
+        "lu": {
+          "index": 5,
+          "unit": "class_id",
+          "zarr_store": "static_normalized.zarr",
+          "stats": {
+            "min": 0.0,
+            "max": 6.0,
+            "mean": 4.072342872619629,
+            "std": 1.3666417598724365,
+            "p99": 6.0,
+            "n_valid": 70000,
+            "n_nan": 0
+          }
+        },
+        "swvl1": {
+          "index": 6,
+          "unit": "m3/m3",
+          "zarr_store": "era5_normalized.zarr",
+          "stats": {
+            "min": -1.2165904261965705e-20,
+            "max": 0.7604217529296875,
+            "mean": 0.27227145433425903,
+            "std": 0.14690007269382477,
+            "p99": 0.6238861083984375,
+            "n_valid": 1000000,
+            "n_nan": 0
+          },
+          "source": "era5_normalized.zarr",
+          "time_selected": true
+        },
+        "swvl2": {
+          "index": 7,
+          "unit": "m3/m3",
+          "zarr_store": "era5_normalized.zarr",
+          "stats": {
+            "min": -1.4556242166948714e-21,
+            "max": 0.7573394775390625,
+            "mean": 0.28239840269088745,
+            "std": 0.13346253335475922,
+            "p99": 0.6188201904296875,
+            "n_valid": 1000000,
+            "n_nan": 0
+          },
+          "source": "era5_normalized.zarr",
+          "time_selected": true
+        },
+        "swvl3": {
+          "index": 8,
+          "unit": "m3/m3",
+          "zarr_store": "era5_normalized.zarr",
+          "stats": {
+            "min": -2.750788157692813e-20,
+            "max": 0.756805419921875,
+            "mean": 0.2789478898048401,
+            "std": 0.13171878457069397,
+            "p99": 0.62017822265625,
+            "n_valid": 1000000,
+            "n_nan": 0
+          },
+          "source": "era5_normalized.zarr",
+          "time_selected": true
+        },
+        "swvl4": {
+          "index": 9,
+          "unit": "m3/m3",
+          "zarr_store": "era5_normalized.zarr",
+          "stats": {
+            "min": -6.443927055711808e-23,
+            "max": 0.7659912109375,
+            "mean": 0.2974288761615753,
+            "std": 0.1382858157157898,
+            "p99": 0.6543731689453125,
+            "n_valid": 1000000,
+            "n_nan": 0
+          },
+          "source": "era5_normalized.zarr",
+          "time_selected": true
+        },
+        "sd": {
+          "index": 10,
+          "unit": "m",
+          "zarr_store": "era5_normalized.zarr",
+          "stats": {
+            "min": -7.3453647229951e-24,
+            "max": 33.3330078125,
+            "mean": 1.830594539642334,
+            "std": 7.253011226654053,
+            "p99": 33.3330078125,
+            "n_valid": 1000000,
+            "n_nan": 0
+          },
+          "source": "era5_normalized.zarr",
+          "time_selected": true
+        },
+        "lai_hv": {
+          "index": 11,
+          "unit": "m2/m2",
+          "zarr_store": "era5_normalized.zarr",
+          "stats": {
+            "min": 0.0,
+            "max": 6.9051513671875,
+            "mean": 1.6799609661102295,
+            "std": 1.7579995393753052,
+            "p99": 6.0015869140625,
+            "n_valid": 1000000,
+            "n_nan": 0
+          },
+          "source": "era5_normalized.zarr",
+          "time_selected": true
+        },
+        "lai_lv": {
+          "index": 12,
+          "unit": "m2/m2",
+          "zarr_store": "era5_normalized.zarr",
+          "stats": {
+            "min": 0.0,
+            "max": 4.8289794921875,
+            "mean": 1.1148083209991455,
+            "std": 0.9640495181083679,
+            "p99": 3.5228271484375,
+            "n_valid": 1000000,
+            "n_nan": 0
+          },
+          "source": "era5_normalized.zarr",
+          "time_selected": true
+        }
+      }
+    },
+    "half_static": {
+      "total": 0,
+      "variables": {}
+    },
+    "finetune_target": {
+      "obs_runoff": {
+        "unit": "mm/day",
+        "zarr_store": "obs_runoff.zarr",
+        "stats": {
+          "min": 0.0,
+          "max": 58.1152229309082,
+          "mean": 1.5302228927612305,
+          "std": 2.3799638748168945,
+          "p99": 11.511326789855957,
+          "n_valid": 2796702,
+          "n_nan": 3938418
+        }
+      }
+    },
+    "time_varying_static": {
+      "total": 7,
+      "variables": {
+        "swvl1": {
+          "index": 6,
+          "unit": "m3/m3",
+          "zarr_store": "era5-land.zarr",
+          "stats": {
+            "min": -1.2165904261965705e-20,
+            "max": 0.7604217529296875,
+            "mean": 0.27227145433425903,
+            "std": 0.14690007269382477,
+            "p99": 0.6238861083984375,
+            "n_valid": 1000000,
+            "n_nan": 0
+          },
+          "source": "era5_normalized.zarr",
+          "time_selected": true,
+          "shape": [
+            12,
+            160,
+            260
+          ]
+        },
+        "swvl2": {
+          "index": 7,
+          "unit": "m3/m3",
+          "zarr_store": "era5-land.zarr",
+          "stats": {
+            "min": -1.4556242166948714e-21,
+            "max": 0.7573394775390625,
+            "mean": 0.28239840269088745,
+            "std": 0.13346253335475922,
+            "p99": 0.6188201904296875,
+            "n_valid": 1000000,
+            "n_nan": 0
+          },
+          "source": "era5_normalized.zarr",
+          "time_selected": true,
+          "shape": [
+            12,
+            160,
+            260
+          ]
+        },
+        "swvl3": {
+          "index": 8,
+          "unit": "m3/m3",
+          "zarr_store": "era5-land.zarr",
+          "stats": {
+            "min": -2.750788157692813e-20,
+            "max": 0.756805419921875,
+            "mean": 0.2789478898048401,
+            "std": 0.13171878457069397,
+            "p99": 0.62017822265625,
+            "n_valid": 1000000,
+            "n_nan": 0
+          },
+          "source": "era5_normalized.zarr",
+          "time_selected": true,
+          "shape": [
+            12,
+            160,
+            260
+          ]
+        },
+        "swvl4": {
+          "index": 9,
+          "unit": "m3/m3",
+          "zarr_store": "era5-land.zarr",
+          "stats": {
+            "min": -6.443927055711808e-23,
+            "max": 0.7659912109375,
+            "mean": 0.2974288761615753,
+            "std": 0.1382858157157898,
+            "p99": 0.6543731689453125,
+            "n_valid": 1000000,
+            "n_nan": 0
+          },
+          "source": "era5_normalized.zarr",
+          "time_selected": true,
+          "shape": [
+            12,
+            160,
+            260
+          ]
+        },
+        "sd": {
+          "index": 10,
+          "unit": "m",
+          "zarr_store": "era5-land.zarr",
+          "stats": {
+            "min": -7.3453647229951e-24,
+            "max": 33.3330078125,
+            "mean": 1.830594539642334,
+            "std": 7.253011226654053,
+            "p99": 33.3330078125,
+            "n_valid": 1000000,
+            "n_nan": 0
+          },
+          "source": "era5_normalized.zarr",
+          "time_selected": true,
+          "shape": [
+            12,
+            160,
+            260
+          ]
+        },
+        "lai_hv": {
+          "index": 11,
+          "unit": "m2/m2",
+          "zarr_store": "era5-land.zarr",
+          "stats": {
+            "min": 0.0,
+            "max": 6.9051513671875,
+            "mean": 1.6799609661102295,
+            "std": 1.7579995393753052,
+            "p99": 6.0015869140625,
+            "n_valid": 1000000,
+            "n_nan": 0
+          },
+          "source": "era5_normalized.zarr",
+          "time_selected": true,
+          "shape": [
+            12,
+            160,
+            260
+          ]
+        },
+        "lai_lv": {
+          "index": 12,
+          "unit": "m2/m2",
+          "zarr_store": "era5-land.zarr",
+          "stats": {
+            "min": 0.0,
+            "max": 4.8289794921875,
+            "mean": 1.1148083209991455,
+            "std": 0.9640495181083679,
+            "p99": 3.5228271484375,
+            "n_valid": 1000000,
+            "n_nan": 0
+          },
+          "source": "era5_normalized.zarr",
+          "time_selected": true,
+          "shape": [
+            12,
+            160,
+            260
+          ]
+        }
+      }
+    }
+  },
+  "migration": "9 dynamic meteorological channels and 13 static channels; seven static channels are target-month selected from ERA5.",
+  "crop_provenance": {
+    "source_bounds": {
+      "time": {
+        "start": 908,
+        "end": 920,
+        "steps": 12
+      },
+      "lat": {
+        "start": 520,
+        "end": 680,
+        "extent": 160
+      },
+      "lon": {
+        "start": 1720,
+        "end": 1980,
+        "extent": 260
+      }
+    },
+    "generated_from": "crop_starm_demo_zarr.py",
+    "manifest_path": "/tmp/starm-github-demo-crop/manifest.json"
+  }
+}
